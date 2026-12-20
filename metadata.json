@@ -1,0 +1,6 @@
+{
+  "name": "EVLab Votol Simulator",
+  "description": "Interactive electric motorcycle powertrain simulator (Phylion 7224B, Votol EM-100-2-GTS, BLDC 2000W) with EM_V3 parameter tuning and Web Serial bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
